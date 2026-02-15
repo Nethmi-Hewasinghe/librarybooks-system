@@ -16,11 +16,11 @@ This project is a full-stack Library Management System built with a C# .NET back
 
 ## 📂 Project Structure
 
-LibraryBooks-System
-├── backend/
-│ └── LibraryApi/
-├── frontend/
-└── docs/
+- LibraryBooks-System
+- ├── backend/
+- │ └── LibraryApi/
+- ├── frontend/
+- └── docs/
 
 
 ---
@@ -41,16 +41,16 @@ LibraryBooks-System
 ## 🧪 API Endpoints
 
 ### Auth
-POST /api/auth/register
-POST /api/auth/login
+- POST /api/auth/register
+- POST /api/auth/login
 
 
 ### Books
-GET /api/books
-GET /api/books/{id}
-POST /api/books
-PUT /api/books/{id}
-DELETE /api/books/{id}
+- GET /api/books
+- GET /api/books/{id}
+- POST /api/books
+- PUT /api/books/{id}
+- DELETE /api/books/{id}
 
 
 ---
@@ -61,9 +61,9 @@ DELETE /api/books/{id}
 Open solution in Visual Studio and run.
 
 ### Frontend
-cd frontend
-npm install
-npm run dev
+- cd frontend
+- npm install
+- npm run dev
 
 
 ---
@@ -75,5 +75,5 @@ This project was developed as part of a Software Engineering Internship assignme
 ---
 
 ## 👩‍💻 Author
-Nethmi Hewasinghe
-Software Engineer Intern Candidate
+- Nethmi Hewasinghe
+- Software Engineer Intern Candidate
