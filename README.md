@@ -75,5 +75,4 @@ This project was developed as part of a Software Engineering Internship assignme
 ---
 
 ## 👩‍💻 Author
-- Nethmi Hewasinghe
-- Software Engineer Intern Candidate
+- Nethmi Hewasinghe  Software Engineer Intern Candidate
